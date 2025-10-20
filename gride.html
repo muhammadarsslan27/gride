@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<style>
+    body{
+        background-color: azure;
+        margin: 0px;
+        padding: 0px;
+        font-family: initial;
+    }
+
+    .container{
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        gap: 5px;
+        padding: 30px;
+    }
+   .heading{
+       background-color: rgb(56, 4, 129);
+       color: aliceblue;
+       text-align: center;
+       padding: 15px;
+       border-radius: 5px;
+   }
+   .main-chaild{
+       display: grid;
+       grid-template-columns: 2fr 1fr;
+       gap: 5px;
+   }
+.younger-chaild{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+}
+article{
+    text-align: center;
+    background-color: lightslategrey;
+    padding: 10px;
+    border-radius: 5px;
+
+}
+.Aside{
+    background-color: teal;
+    text-align: center;
+    padding: 15px;
+    border-radius: 5px;
+}
+.footer{
+    background-color: yellowgreen;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+</style>
+
+    <div  class="container">
+        <div class="heading"> <b> Header </b></div>
+        <div class="main-chaild">
+            <div class="younger-chaild">
+                <article>Artica1</article>
+                <article>Artica2</article>
+                <article>Artica3</article>
+                <article>Artica4</article>
+                <article>Artica5</article>
+                <article>Artica6</article>
+            </div>
+            <div class=Aside>Aside</div>
+        </div>
+        <footer class="footer"> <b> footer</b></footer>
+    </div>
+</body>
+</html>
